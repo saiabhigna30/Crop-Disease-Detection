@@ -1,0 +1,6 @@
+plantenv/
+venv/
+__pycache__/
+*.pt
+*.pyc
+Flask Deployed App/static/uploads/

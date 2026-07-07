@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+{% extends 'base.html' %}
+{% block pagetitle %}
+About
+{% endblock pagetitle %}
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+        body { background-color: #f0fff0; text-align: center; padding: 20px; }
+        .container { max-width: 900px; margin: auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .header { padding: 20px; background: #228B22; color: white; font-size: 24px; font-weight: bold; border-radius: 10px; }
+        .content { text-align: left; padding: 20px; font-size: 18px; color: #333; }
+        .footer { padding: 10px; margin-top: 20px; font-size: 14px; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">🍀 Plant Disease Detection 🍀</div>
+        <div class="content">
+            <h2>What is Plant Disease Detection?</h2>
+            <p>Plant disease detection is a crucial process in agriculture that helps identify infections early, preventing large-scale crop damage. Advanced AI and machine learning models analyze images of plants to detect symptoms of diseases.</p>
+            
+            <h2>Common Plant Diseases</h2>
+            <ul>
+                <li><strong>Powdery Mildew:</strong> White powdery spots on leaves and stems.</li>
+                <li><strong>Leaf Blight:</strong> Brown spots and yellowing of leaves.</li>
+                <li><strong>Rust:</strong> Orange or red spots on leaves.</li>
+                <li><strong>Black Rot:</strong> Dark, mushy spots on fruits and leaves.</li>
+            </ul>
+            
+            <h2>How AI Helps in Detection</h2>
+            <p>AI-based plant disease detection systems use deep learning models trained on thousands of plant images to accurately identify diseases. These systems can be integrated into mobile applications or web platforms for easy access by farmers.</p>
+        </div>
+        <div class="footer">Created by Abhigna | &copy; 2025 Plant Health Initiative</div>
+    </div>
+</body>
+</html>
